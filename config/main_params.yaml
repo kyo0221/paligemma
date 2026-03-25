@@ -1,0 +1,5 @@
+paligemma_caption_node:
+  ros__parameters:
+    interval_ms: 500
+    prompt: "caption en"
+    max_new_tokens: 64
